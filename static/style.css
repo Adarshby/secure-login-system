@@ -1,0 +1,171 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#0f172a;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    max-width:450px;
+}
+
+.card{
+    background:#1e293b;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.4);
+}
+
+h1,h2{
+    text-align:center;
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#cbd5e1;
+    margin-bottom:30px;
+}
+
+input{
+    width:100%;
+    padding:14px;
+    margin:12px 0;
+    border:1px solid #334155;
+    border-radius:8px;
+    outline:none;
+    background:#0f172a;
+    color:white;
+    font-size:16px;
+}
+
+input:focus{
+    border-color:#38bdf8;
+}
+
+button,
+.btn{
+    display:block;
+    width:100%;
+    text-align:center;
+    padding:14px;
+    margin-top:20px;
+    border:none;
+    border-radius:8px;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    font-size:17px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover,
+.btn:hover{
+    background:#1d4ed8;
+}
+
+.buttons{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.bottom-text{
+    margin-top:20px;
+    text-align:center;
+    color:#cbd5e1;
+}
+
+.bottom-text a{
+    color:#38bdf8;
+    text-decoration:none;
+}
+
+.bottom-text a:hover{
+    text-decoration:underline;
+}
+
+.alert{
+    padding:12px;
+    margin-bottom:15px;
+    border-radius:8px;
+    text-align:center;
+    color:white;
+}
+
+.success{
+    background:#16a34a;
+}
+
+.warning{
+    background:#ca8a04;
+}
+
+.danger{
+    background:#dc2626;
+}
+
+.info{
+    background:#2563eb;
+}
+
+.success-text{
+    text-align:center;
+    color:#22c55e;
+    margin:20px 0;
+}
+
+.info{
+    color:white;
+    padding:12px;
+    border-radius:8px;
+    margin:20px 0;
+}
+
+.dashboard-actions{
+    margin-top:25px;
+}
+
+.logout-btn{
+    background:#dc2626;
+}
+
+.logout-btn:hover{
+    background:#b91c1c;
+}
+
+@media(max-width:500px){
+
+    .card{
+        padding:25px;
+    }
+
+    h1{
+        font-size:28px;
+    }
+
+    h2{
+        font-size:24px;
+    }
+
+    input{
+        font-size:15px;
+    }
+
+    button,
+    .btn{
+        font-size:16px;
+    }
+}

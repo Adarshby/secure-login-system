@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Login System</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="card">
+
+            <h1>🔐 Secure Login System</h1>
+
+            <p class="subtitle">
+                A secure authentication system built using Flask, SQLite, and bcrypt.
+            </p>
+
+            <div class="buttons">
+
+                <a href="{{ url_for('register') }}" class="btn">
+                    Register
+                </a>
+
+                <a href="{{ url_for('login') }}" class="btn">
+                    Login
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
